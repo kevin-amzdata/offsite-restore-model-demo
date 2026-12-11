@@ -82,6 +82,10 @@ Same two tests, DEMO vs. full model:
 
 Every score above comes from simulated shops. Nothing has been checked against a real ad account yet, so accuracy on real accounts is still unknown.
 
+## For everything besides off-Amazon ads, use the analysis kit
+
+Why revenue changed, on-Amazon ads, Buy Box, stock and the next 13 weeks are covered in another repository: [Amazon Analysis Kit for Claude](https://github.com/kevin-amzdata/amazon-analysis-kit). Its off-Amazon part uses this DEMO.
+
 ## Want the full model or related services? Get in touch
 
 - Threads: [@kevin.amzdata](https://www.threads.com/@kevin.amzdata)

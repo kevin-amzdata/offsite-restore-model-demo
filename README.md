@@ -82,6 +82,10 @@
 
 上面所有成績都是在模擬的假店上考出來的，還沒有用真實帳戶驗證。真實帳戶上的準度目前還不知道。
 
+## 想分析站外以外的東西，可以用分析套件
+
+營收為什麼變了、站內廣告、Buy Box、庫存、接下來 13 週，這些在另一個程式庫：[Amazon 數據分析套件](https://github.com/kevin-amzdata/amazon-analysis-kit)。它的站外部分用的就是這個 DEMO 版。
+
 ## 想要完整版或相關服務，直接找我
 
 - Threads：[@kevin.amzdata](https://www.threads.com/@kevin.amzdata)
