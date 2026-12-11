@@ -1,0 +1,12 @@
+campaign,market,category,landing
+US-Search-01,US,search,direct
+US-Search-02,US,search,direct
+US-Social-01,US,social,direct
+US-Social-02,US,social,direct
+US-Video-Display-01,US,video_display,direct
+AU-Search-01,AU,search,direct
+AU-Search-02,AU,search,via_site
+AU-Search-03,AU,search,direct
+AU-Search-04,AU,search,direct
+AU-Video-Display-01,AU,video_display,direct
+AU-Social-01,AU,social,direct
