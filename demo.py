@@ -15,7 +15,7 @@
     For each campaign: amazon_clicks x benchmark from rates_demo.csv / 100,
     then add up by market.
 
-Copyright (c) 2026 Kevin Cheng (Cheng Kai Wen). CC BY-NC 4.0.
+Copyright (c) 2026 Kevin Cheng (Cheng Kai Wen). CC BY 4.0.
 """
 import os
 import sys

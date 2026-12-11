@@ -57,7 +57,7 @@
 
 ## DEMO 大約每 10 個市場有 3 到 4 個抓得準
 
-用兩批模擬假店考試，共 1,500 間店、4,059 個市場。「抓得準」是指估計落在正確答案上下 25% 以內。
+用兩批模擬假店考試，共 1,500 間店、4,059 個市場。「抓得準」是指估計落在正確答案上下 25% 以內。例如正確答案是 100 件，估 75 到 125 件就算準。
 
 - 考場一：41% 的市場抓得準。
 - 考場二：33% 的市場抓得準。
@@ -82,10 +82,14 @@
 
 上面所有成績都是在模擬的假店上考出來的，還沒有用真實帳戶驗證。真實帳戶上的準度目前還不知道。
 
-## 想要完整版或相關服務：Threads 私訊 @thekcsalon
+## 想要完整版或相關服務，直接找我
 
-## 授權：可以用、可以改，要標名，不能商用
+- Threads：[@kevin.amzdata](https://www.threads.com/@kevin.amzdata)
+- LinkedIn：[kevin-amzdata](https://www.linkedin.com/in/kevin-amzdata)
+- X：[@kevin_amzdata](https://x.com/kevin_amzdata)
 
-本專案採用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。使用或改寫時請標明出處：Kevin Cheng。不能拿來做商業用途。全文見 [LICENSE](LICENSE)。
+## 授權：可以用、可以改、可以商用，要標名
+
+本專案採用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。使用或改寫時請標明出處：Kevin Cheng，並說明你改了什麼。全文見 [LICENSE](LICENSE)。
 
 Copyright (c) 2026 Kevin Cheng (Cheng Kai Wen)

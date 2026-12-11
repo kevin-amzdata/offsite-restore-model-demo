@@ -57,7 +57,7 @@ Results are printed on screen and saved to `result.csv`: market, clicks, clicks 
 
 ## The DEMO gets about 3 or 4 markets in 10 right
 
-It was tested on two batches of simulated shops: 1,500 shops and 4,059 markets in total. "Right" means the estimate lands within 25% of the true answer.
+It was tested on two batches of simulated shops: 1,500 shops and 4,059 markets in total. "Right" means the estimate lands within 25% of the true answer. For example, if the true answer is 100 units, an estimate of 75 to 125 counts as right.
 
 - Test 1: 41% of markets were right.
 - Test 2: 33% of markets were right.
@@ -82,10 +82,14 @@ Same two tests, DEMO vs. full model:
 
 Every score above comes from simulated shops. Nothing has been checked against a real ad account yet, so accuracy on real accounts is still unknown.
 
-## Want the full model or related services? DM @thekcsalon on Threads
+## Want the full model or related services? Get in touch
 
-## License: free to use and adapt, with credit, not for commercial use
+- Threads: [@kevin.amzdata](https://www.threads.com/@kevin.amzdata)
+- LinkedIn: [kevin-amzdata](https://www.linkedin.com/in/kevin-amzdata)
+- X: [@kevin_amzdata](https://x.com/kevin_amzdata)
 
-Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Credit: Kevin Cheng. No commercial use. Full text in [LICENSE](LICENSE).
+## License: free to use, adapt and use commercially, with credit
+
+Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Kevin Cheng and say what you changed. Full text in [LICENSE](LICENSE).
 
 Copyright (c) 2026 Kevin Cheng (Cheng Kai Wen)
