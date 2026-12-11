@@ -2,7 +2,7 @@
 
 [English](README.en.md)
 
-把 Google、Meta、X 這些站外廣告帶到 Amazon 的成果，用跟 Amazon 站內廣告報表一樣的算法算出來：大概賣了幾件、ROAS 多少。整個資料夾丟進 Claude 就能跑。
+把 Google、Meta、X 這些站外廣告帶到 Amazon 的成果，用跟 Amazon 站內廣告報表一樣的算法算出來：大概賣了幾件、ROAS 多少。把檔案丟進 Claude 就能跑。
 
 這是 DEMO 版，只做完整版的第一步，準度比完整版低很多。目前只在模擬資料（假店）上驗證過，還沒有真實帳戶的驗證。
 
@@ -27,12 +27,12 @@
 ## 三步就能用
 
 1. **下載**：在這個頁面按綠色的「Code」，選「Download ZIP」，解壓縮。
-2. **丟進 Claude**：開一個新對話（要開啟 Claude 的程式執行功能），把整個資料夾和你自己的站外廣告報表一起上傳。報表要有每天、每個活動的點擊和花費。
+2. **丟進 Claude**：開一個新對話（要開啟 Claude 的程式執行功能），把解壓縮後的 `demo.py`、`rates_demo.csv`、`README.md` 三個檔，和你自己的站外廣告報表一起上傳。報表要有每天、每個活動的點擊和花費。
 3. **把下面這段話貼給 Claude**：
 
 ```
-我上傳了「站外還原模型 DEMO 版」的資料夾，還有我的站外廣告報表。請幫我：
-1. 先讀資料夾裡的 README.md。
+我上傳了「站外還原模型 DEMO 版」的檔案，還有我的站外廣告報表。請幫我：
+1. 先讀 README.md。
 2. 把我的廣告報表整理成 campaigns.csv 和 daily.csv（欄位照 README），放進一個新資料夾。
    - category（廣告類別）：Google 搜尋廣告（品牌字、一般字都算）填 search；Meta、X 這類社群動態裡的廣告填 social；YouTube 這類影片廣告、展示型廣告填 video_display。
    - landing（落地方式）：廣告直接連到 Amazon 填 direct；先到我自己的官網，再按按鈕去 Amazon 填 via_site。

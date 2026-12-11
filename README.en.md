@@ -2,7 +2,7 @@
 
 [繁體中文](README.md)
 
-It takes what your off-Amazon ads (Google, Meta, X and so on) brought to Amazon, and counts it the same way Amazon's own ads reports do: roughly how many units sold, and what ROAS that means. Drop the folder into Claude and it runs.
+It takes what your off-Amazon ads (Google, Meta, X and so on) brought to Amazon, and counts it the same way Amazon's own ads reports do: roughly how many units sold, and what ROAS that means. Drop the files into Claude and it runs.
 
 This is the DEMO. It does only the first step of the full model and is much less accurate. So far it has been tested only on simulated shops, not on any real ad account.
 
@@ -27,12 +27,12 @@ Example: a search ad linking straight to Amazon gets 1,000 clicks. The DEMO esti
 ## Three steps to use it
 
 1. **Download**: on this page click the green "Code" button, choose "Download ZIP", and unzip it.
-2. **Upload to Claude**: start a new chat (with Claude's code execution turned on) and upload the whole folder together with your own off-Amazon ad reports. The reports need clicks and spend per campaign per day.
+2. **Upload to Claude**: start a new chat (with Claude's code execution turned on) and upload three files from the unzipped folder (`demo.py`, `rates_demo.csv`, `README.en.md`) together with your own off-Amazon ad reports. The reports need clicks and spend per campaign per day.
 3. **Paste this to Claude**:
 
 ```
-I've uploaded the "Offsite Restore Model DEMO" folder and my off-Amazon ad reports. Please:
-1. Read README.en.md in the folder first.
+I've uploaded the "Offsite Restore Model DEMO" files and my off-Amazon ad reports. Please:
+1. Read README.en.md first.
 2. Turn my ad reports into campaigns.csv and daily.csv (columns as in the README) in a new folder.
    - category: Google search ads (brand or non-brand keywords) = search; ads in social feeds like Meta or X = social; video ads like YouTube, and display ads = video_display.
    - landing: the ad links straight to Amazon = direct; the ad goes to my own website first and a button there goes to Amazon = via_site.
